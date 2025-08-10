@@ -1,0 +1,17 @@
+h3{
+    font-size: 80px;
+    text-align: center;
+    color: burlywood;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-image: url("assets/to do.avif");
+    background-size: cover;
+    ;
+}
+
+#lisr {
+    text-align: center;
+}
